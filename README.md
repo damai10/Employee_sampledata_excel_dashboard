@@ -21,3 +21,5 @@ Sample employee dataset used for learning purposes.
 
 ## Acknowledgment
 Thanks to Ayushi Jain for her Excel dashboard tutorials that guided this learning project.
+<img width="1920" height="1080" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/ff47c225-ed4f-4254-80fb-2230e05055d9" />
+
